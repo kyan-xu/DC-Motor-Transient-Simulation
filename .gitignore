@@ -1,0 +1,17 @@
+# MATLAB temporary files
+*.asv
+*.m~
+*.mex*
+
+# Simulink cache files
+*.slxc
+*.slx.autosave
+slprj/
+
+# Generated code
+*_ert_rtw/
+*_grt_rtw/
+
+# Windows temporary files
+Thumbs.db
+Desktop.ini
