@@ -1,4 +1,4 @@
-﻿# DC Motor Transient Simulation
+# DC Motor Transient Simulation
 
 ## Project Overview
 
@@ -6,37 +6,38 @@ This project investigates the electrical and mechanical transient behaviour of b
 
 ## Project Objectives
 
-- Understand DC motor startup and inrush current.
-- Investigate the relationship between motor speed and back EMF.
-- Analyse supply voltage sag during motor startup.
-- Investigate inductive kickback during motor switching.
-- Evaluate flyback diode protection.
+* Understand DC motor startup and inrush current.
+* Investigate the relationship between motor speed and back EMF.
+* Analyse supply voltage sag during motor startup.
+* Investigate inductive kickback during motor switching.
+* Evaluate flyback diode protection.
 
 ## Development Roadmap
 
-- [ ] Experiment 01: DC Motor Startup
-- [ ] Experiment 02: Supply Voltage Sag
-- [ ] Experiment 03: Inductive Kickback
-- [ ] Experiment 04: Flyback Diode Protection
-- [ ] Experiment 05: H-Bridge Motor Drive
-- [ ] Experiment 06: Closed-Loop Speed Control
+* \- \[x] \[Experiment 01: DC Motor Startup](Documentation/Experiment\_01.md)
+* \[ ] Experiment 02: Supply Voltage Sag
+* \[ ] Experiment 03: Inductive Kickback
+* \[ ] Experiment 04: Flyback Diode Protection
+* \[ ] Experiment 05: H-Bridge Motor Drive
+* \[ ] Experiment 06: Closed-Loop Speed Control
 
 ## Repository Structure
 
-| Directory | Description |
-| --- | --- |
-| Models | Simulink and Simscape models |
-| Scripts | MATLAB scripts |
-| Results | Simulation results and waveforms |
-| Documentation | Theoretical analysis and experimental records |
+|Directory|Description|
+|-|-|
+|Models|Simulink and Simscape models|
+|Scripts|MATLAB scripts|
+|Results|Simulation results and waveforms|
+|Documentation|Theoretical analysis and experimental records|
 
 ## Development Tools
 
-- MATLAB
-- Simulink
-- Simscape Electrical
-- Git and GitHub
+* MATLAB
+* Simulink
+* Simscape Electrical
+* Git and GitHub
 
 ## Project Status
 
 Initial development.
+
